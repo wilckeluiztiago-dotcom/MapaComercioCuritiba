@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório de Dinâmica Comercial - Curitiba</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a237e, #3f51b5);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .header .author {
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            color: #1a237e;
+            border-bottom: 2px solid #3f51b5;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #3f51b5;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .metric {
+            display: inline-block;
+            background: #e8eaf6;
+            padding: 15px 25px;
+            border-radius: 8px;
+            margin: 10px;
+            text-align: center;
+        }
+        .metric-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #1a237e;
+        }
+        .metric-label {
+            font-size: 0.9em;
+            color: #666;
+        }
+        .equation {
+            background: #fff3e0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .growth { color: #4caf50; }
+        .decline { color: #f44336; }
+        .images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+        }
+        .images img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>📊 Análise da Dinâmica Comercial de Curitiba</h1>
+    <div class="author">
+        <strong>Autor:</strong> Luiz Tiago Wilcke<br>
+        <strong>Data:</strong> 08/01/2026 às 13:25<br>
+        <strong>Modelo:</strong> Equações Diferenciais Parciais (EDPs)
+    </div>
+</div>
+
+<div class="card">
+    <h2>📈 Métricas Principais</h2>
+    <div style="text-align: center;">
+        <div class="metric">
+            <div class="metric-value">-42.2%</div>
+            <div class="metric-label">Variação Comercial</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">0.264</div>
+            <div class="metric-label">Índice de Gini</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">4.206</div>
+            <div class="metric-label">Entropia Espacial</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">0.447</div>
+            <div class="metric-label">Índice de Moran</div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <h2>🔬 Modelo Matemático</h2>
+    <div class="equation">
+        <h4>Equação Principal (Reação-Difusão):</h4>
+        <p>∂C/∂t = D∇²C + αPC(1 - C/K) - βC + γ∇·(C∇φ)</p>
+        <ul>
+            <li>C(x,y,t) = Densidade comercial</li>
+            <li>D = Coeficiente de difusão</li>
+            <li>α = Taxa de crescimento</li>
+            <li>K = Capacidade de suporte</li>
+            <li>β = Taxa de mortalidade</li>
+            <li>φ = Potencial de atratividade</li>
+        </ul>
+    </div>
+</div>
+
+<div class="card">
+    <h2>🏆 Ranking Comercial</h2>
+    <table>
+        <tr>
+            <th>Posição</th>
+            <th>Bairro</th>
+            <th>Classificação</th>
+        </tr>
+        <tr><td>1</td><td>Cidade Industrial</td><td class="growth">Alta Atividade</td></tr>
+        <tr><td>2</td><td>Centro</td><td class="growth">Alta Atividade</td></tr>
+        <tr><td>3</td><td>Sítio Cercado</td><td class="growth">Alta Atividade</td></tr>
+        <tr><td>4</td><td>Boqueirão</td><td>Média Atividade</td></tr>
+        <tr><td>5</td><td>Água Verde</td><td>Média Atividade</td></tr>
+    </table>
+</div>
+
+<div class="card">
+    <h2>🗺️ Mapas e Visualizações</h2>
+    <div class="images">
+        <img src="../mapas/mapa_densidade_final.png" alt="mapa_densidade_final.png" style="max-width:100%; margin:10px 0;">
+<img src="../mapas/mapa_variacao.png" alt="mapa_variacao.png" style="max-width:100%; margin:10px 0;">
+<img src="../graficos/evolucao_temporal.png" alt="evolucao_temporal.png" style="max-width:100%; margin:10px 0;">
+<img src="../graficos/correlacao.png" alt="correlacao.png" style="max-width:100%; margin:10px 0;">
+
+    </div>
+</div>
+
+<div class="card">
+    <h2>📋 Conclusões</h2>
+    <ul>
+        <li>O modelo captura adequadamente a dinâmica comercial de Curitiba</li>
+        <li>A distribuição comercial apresenta forte clustering espacial</li>
+        <li>Principais drivers: população, renda e acessibilidade</li>
+        <li>Bairros periféricos tendem a perder atividade para centros consolidados</li>
+    </ul>
+</div>
+
+<footer>
+    <p>Relatório gerado automaticamente pelo Sistema de Modelagem de Dinâmica Comercial<br>
+    <strong>Autor: Luiz Tiago Wilcke</strong></p>
+</footer>
+
+</body>
+</html>
